@@ -38,7 +38,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 @Mod(NewRecipes.MODID)
 public class NewRecipes {
     // Define mod id in a common place for everything to reference
-    public static final String MODID = "newrecipes";
+    public static final String MODID = "new_recipes";
     // Directly reference a slf4j logger
     public static final Logger LOGGER = LogUtils.getLogger();
 
