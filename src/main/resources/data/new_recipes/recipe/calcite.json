@@ -1,0 +1,18 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "item": "create:limestone"
+    },
+    {
+      "item": "minecraft:cobblestone"
+    }
+  ],
+  "results": [
+    {
+      "count": 1,
+      "id": "minecraft:calcite"
+    }
+  ],
+  "heatRequirement": "none"
+}

@@ -1,0 +1,105 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "minecraft:amethyst_block"
+  },
+  "loops": 5,
+  "results": [
+    {
+      "id": "minecraft:budding_amethyst",
+      "chance": 1.0
+    },
+    {
+      "id": "minecraft:amethyst_shard",
+      "chance": 10.0
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "new_recipes:incomplete_budding_amethyst"
+        },
+        [
+          {
+            "item": "minecraft:amethyst_shard"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "new_recipes:incomplete_budding_amethyst"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "new_recipes:incomplete_budding_amethyst"
+        }
+      ],
+      "results": [
+        {
+          "id": "new_recipes:incomplete_budding_amethyst"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "new_recipes:incomplete_budding_amethyst"
+        }
+      ],
+      "results": [
+        {
+          "id": "new_recipes:incomplete_budding_amethyst"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "new_recipes:incomplete_budding_amethyst"
+        }
+      ],
+      "results": [
+        {
+          "id": "new_recipes:incomplete_budding_amethyst"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "new_recipes:incomplete_budding_amethyst"
+        }
+      ],
+      "results": [
+        {
+          "id": "new_recipes:incomplete_budding_amethyst"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "new_recipes:incomplete_budding_amethyst"
+        }
+      ],
+      "results": [
+        {
+          "id": "new_recipes:incomplete_budding_amethyst"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "new_recipes:incomplete_budding_amethyst"
+  }
+}

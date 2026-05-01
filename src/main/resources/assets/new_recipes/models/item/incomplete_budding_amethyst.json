@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "new_recipes:item/incomplete_budding_amethyst"
+  }
+}
