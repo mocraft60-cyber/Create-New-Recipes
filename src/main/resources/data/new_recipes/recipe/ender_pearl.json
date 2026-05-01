@@ -1,0 +1,19 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "minecraft:end_stone"
+    }
+  ],
+  "processing_time": 100,
+  "results": [
+    {
+      "chance": 0.03,
+      "id": "minecraft:popped_chorus_fruit"
+    },
+    {
+      "chance": 0.01,
+      "id": "minecraft:ender_pearl"
+    }
+  ]
+}
