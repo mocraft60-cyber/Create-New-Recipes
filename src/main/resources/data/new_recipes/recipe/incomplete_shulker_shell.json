@@ -1,0 +1,14 @@
+{
+  "type": "create:haunting",
+  "ingredients": [
+    {
+      "item": "minecraft:purpur_pillar"
+    }
+  ],
+  "results": [
+    {
+      "chance": 0.005,
+      "id": "new_recipes:incomplete_shulker_shell"
+    }
+  ]
+}

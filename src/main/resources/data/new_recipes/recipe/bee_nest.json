@@ -1,0 +1,62 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "minecraft:beehive"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "id": "minecraft:bee_nest",
+      "chance": 1.0
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:cutting",
+      "ingredients": [
+        {
+          "item": "minecraft:beehive"
+        }
+      ],
+      "results": [
+        {
+          "id": "minecraft:beehive"
+        }
+      ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "minecraft:beehive"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 1000,
+          "fluid": "create:honey"
+        }
+      ],
+      "results": [
+        {
+          "id": "minecraft:beehive"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "minecraft:beehive"
+        }
+      ],
+      "results": [
+        {
+          "id": "minecraft:beehive"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "minecraft:beehive"
+  }
+}

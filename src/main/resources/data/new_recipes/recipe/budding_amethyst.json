@@ -34,7 +34,7 @@
       ]
     },
     {
-      "type": "create:pressing",
+      "type": "create:cutting",
       "ingredients": [
         {
           "item": "new_recipes:incomplete_budding_amethyst"

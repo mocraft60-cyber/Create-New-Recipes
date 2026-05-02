@@ -1,0 +1,97 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "new_recipes:incomplete_shulker_shell"
+  },
+  "loops": 3,
+  "results": [
+    {
+      "id": "minecraft:shulker_shell"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "new_recipes:incomplete_shulker_shell"
+        }
+      ],
+      "results": [
+        {
+          "id": "new_recipes:incomplete_shulker_shell_2"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "new_recipes:incomplete_shulker_shell_2"
+        },
+        [
+          {
+            "item": "create:powdered_obsidian"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "new_recipes:incomplete_shulker_shell_2"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "new_recipes:incomplete_shulker_shell_2"
+        },
+        [
+          {
+            "item": "minecraft:ender_eye"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "new_recipes:incomplete_shulker_shell_2"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "new_recipes:incomplete_shulker_shell_2"
+        },
+        [
+          {
+            "item": "create:powdered_obsidian"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "new_recipes:incomplete_shulker_shell_2"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "new_recipes:incomplete_shulker_shell_2"
+        }
+      ],
+      "results": [
+        {
+          "id": "new_recipes:incomplete_shulker_shell_2"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "new_recipes:incomplete_shulker_shell_2"
+  }
+}

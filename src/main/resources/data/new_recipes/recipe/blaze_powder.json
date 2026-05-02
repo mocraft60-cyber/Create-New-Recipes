@@ -8,11 +8,11 @@
   "processing_time": 100,
   "results": [
     {
-      "chance": 0.4,
+      "chance": 0.05,
       "id": "minecraft:nether_wart"
     },
     {
-      "chance": 0.3,
+      "chance": 0.1,
       "id": "minecraft:blaze_powder"
     }
   ]

@@ -1,0 +1,62 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "create:golden_sheet"
+  },
+  "loops": 2,
+  "results": [
+    {
+      "id": "minecraft:netherite_ingot",
+      "chance": 0.95
+    },
+    {
+      "id": "minecraft:nether_brick",
+      "chance": 0.05
+    },
+    {
+      "id": "minecraft:gold_nugget",
+      "chance": 0.05
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "new_recipes:incomplete_netherite_ingot"
+        },
+        [
+          {
+            "item": "minecraft:netherite_scrap"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "new_recipes:incomplete_netherite_ingot"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "new_recipes:incomplete_netherite_ingot"
+        },
+        [
+          {
+            "item": "create:golden_sheet"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "new_recipes:incomplete_netherite_ingot"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "new_recipes:incomplete_netherite_ingot"
+  }
+}
