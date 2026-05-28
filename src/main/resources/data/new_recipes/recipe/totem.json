@@ -1,0 +1,89 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "new_recipes:incomplete_totem"
+  },
+  "loops": 3,
+  "results": [
+    {
+      "id": "minecraft:totem_of_undying",
+      "chance": 1.0
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "new_recipes:incomplete_totem"
+        },
+        {
+          "type": "fluid_stack",
+          "amount": 25,
+          "components": {
+            "create:potion_fluid_bottle_type": "regular",
+            "minecraft:potion_contents": {
+              "potion": "minecraft:healing"
+            }
+          },
+          "fluid": "create:potion"
+        }
+      ],
+      "results": [
+        {
+          "id": "new_recipes:incomplete_totem"
+        }
+      ]
+    },{
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "new_recipes:incomplete_totem"
+        },
+        {
+          "type": "fluid_stack",
+          "amount": 25,
+          "components": {
+            "create:potion_fluid_bottle_type": "regular",
+            "minecraft:potion_contents": {
+              "potion": "minecraft:regeneration"
+            }
+          },
+          "fluid": "create:potion"
+        }
+      ],
+      "results": [
+        {
+          "id": "new_recipes:incomplete_totem"
+        }
+      ]
+    },{
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "new_recipes:incomplete_totem"
+        },
+        {
+          "type": "fluid_stack",
+          "amount": 25,
+          "components": {
+            "create:potion_fluid_bottle_type": "regular",
+            "minecraft:potion_contents" : {
+              "potion": "minecraft:fire_resistance"
+            }
+          },
+          "fluid": "create:potion"
+        }
+      ],
+      "results": [
+        {
+          "id": "new_recipes:incomplete_totem"
+        }
+      ]
+    }
+
+  ],
+  "transitional_item": {
+    "id": "new_recipes:incomplete_totem"
+  }
+}

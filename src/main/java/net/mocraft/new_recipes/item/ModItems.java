@@ -21,6 +21,9 @@ public class ModItems {
     public static final DeferredItem<Item> INCOMPLETE_SHULKER_SHELL2 = ITEMS.register("incomplete_shulker_shell_2",
             () -> new Item(new Item.Properties()));
 
+    public static final DeferredItem<Item> INCOMPLETE_TOTEM = ITEMS.register("incomplete_totem",
+            () -> new Item(new Item.Properties().stacksTo(1)));
+
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);
     }

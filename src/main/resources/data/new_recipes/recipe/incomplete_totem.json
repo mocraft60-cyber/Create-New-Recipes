@@ -1,0 +1,69 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "create:golden_sheet"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "id": "new_recipes:incomplete_totem",
+      "chance": 1.0
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create:golden_sheet"
+        },
+        [
+          {
+            "item": "minecraft:gold_block"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "create:golden_sheet"
+        }
+      ]
+    },
+
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "create:golden_sheet"
+        }
+      ],
+      "results": [
+        {
+          "id": "create:golden_sheet"
+        }
+      ]
+    },
+
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create:golden_sheet"
+        },
+        [
+          {
+            "item": "minecraft:gold_block"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "create:golden_sheet"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "create:golden_sheet"
+  }
+}
