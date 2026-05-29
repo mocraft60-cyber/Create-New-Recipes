@@ -1,0 +1,14 @@
+{
+  "type": "create:haunting",
+  "ingredients": [
+    {
+      "item": "minecraft:soul_soil"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:ghast_tear",
+      "chance": 0.02
+    }
+  ]
+}

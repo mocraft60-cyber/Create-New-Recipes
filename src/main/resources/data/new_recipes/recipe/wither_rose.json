@@ -1,0 +1,14 @@
+{
+  "type": "create:haunting",
+  "ingredients": [
+    {
+      "tag": "minecraft:small_flowers"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:wither_rose",
+      "chance": 0.05
+    }
+  ]
+}

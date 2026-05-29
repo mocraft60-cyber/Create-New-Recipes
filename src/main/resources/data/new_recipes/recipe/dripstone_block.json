@@ -1,0 +1,21 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "create:ochrum"
+    },
+    {
+      "item": "minecraft:stone"
+    },
+    {
+      "type": "fluid_stack",
+      "amount": 25,
+      "fluid": "minecraft:water"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:dripstone_block"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "type": "create:compacting",
+  "heat_requirement": "heated",
+  "ingredients": [
+
+    {
+      "item": "minecraft:blaze_powder"
+    },{
+      "item": "minecraft:blaze_powder"
+    },{
+      "item": "minecraft:blaze_powder"
+    },{
+      "item": "minecraft:blaze_powder"
+    },{
+      "item": "minecraft:blaze_powder"
+    },{
+      "item": "minecraft:blaze_powder"
+    }
+  ],
+  "results": [
+    {
+      "count": 1,
+      "id": "minecraft:blaze_rod"
+    }
+  ]
+
+}
